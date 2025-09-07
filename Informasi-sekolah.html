@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMAK Setia Bakti Ruteng</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: left;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        #content-area {
+            padding: 20px;
+            margin-top: 20px;
+            min-height: 300px;
+        }
+
+        #search-box {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        #search-input {
+            width: 70%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        #search-button {
+            padding: 8px 12px;
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#" id="home-link">HOME ↓</a></li>
+            </ul>
+        </nav>
+        <div id="search-box">
+            <input type="text" id="search-input" placeholder="cari sesuatu">
+            <button id="search-button">Cari</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="content-area">
+            <!-- Konten akan ditampilkan di sini -->
+        </div>
+    </div>
+
+    <script>
+        // Data Informasi Sekolah
+        const infoSekolah = {
+            nama: "SMAK Setia Bakti Ruteng",
+            alamat: "Jl. Ahmad Yani No. 6, Ruteng, Flores – NTT",
+            status: "Sekolah Swasta Katolik",
+            visi: "Menjadi sekolah Katolik yang unggul dalam iman, ilmu, dan pelayanan.",
+            misi: [
+                "Membentuk pribadi beriman yang berkarakter Kristiani.",
+                "Meningkatkan mutu akademik dan non-akademik.",
+                "Membina siswa agar disiplin, bertanggung jawab, dan peduli lingkungan.",
+                "Mengembangkan bakat dan minat melalui kegiatan ekstrakurikuler."
+            ],
+            fasilitas: [
+                "Ruang kelas lengkap dengan sarana belajar",
+                "Perpustakaan sekolah",
+                "Laboratorium IPA & Komputer",
+                "Aula dan lapangan olahraga",
+                "Ruang doa & kegiatan rohani"
+            ],
+            tataTertib: {
+                kehadiranWaktu: [
+                    "Jam masuk sekolah pukul 07.00 WITA, pulang sesuai jadwal.",
+                    "Siswa wajib hadir tepat waktu dan mengikuti doa pagi bersama.",
+                    "Ketidakhadiran harus disertai surat izin dari orang tua."
+                ],
+                seragamPenampilan: [
+                    "Seragam harian, olahraga, dan batik wajib digunakan sesuai jadwal.",
+                    "Siswa laki-laki berambut rapi, tidak gondrong; siswa perempuan berpenampilan sopan.",
+                    "Tidak diperbolehkan memakai make-up berlebihan, cat rambut, atau aksesoris mencolok."
+                ],
+                sikapTataKrama: [
+                    "Menghormati guru, karyawan, dan sesama siswa.",
+                    "Wajib mengikuti kegiatan rohani Katolik dan doa bersama.",
+                    "Dilarang membawa rokok, minuman keras, narkoba, atau barang terlarang.",
+                    "Tidak diperbolehkan menggunakan HP saat pelajaran berlangsung.",
+                    "Siswa wajib menjaga kebersihan kelas, taman, dan lingkungan sekolah.",
+                    "Bullying, kekerasan, atau perkelahian tidak ditoleransi."
+                ],
+                kegiatanBelajar: [
+                    "Siswa wajib membawa perlengkapan belajar setiap hari.",
+                    "Tugas dan pekerjaan rumah harus dikumpulkan tepat waktu.",
+                    "Dilarang mencontek dalam ulangan/ujian."
+                ],
+                sanksi: [
+                    "Teguran lisan dari guru/pembina.",
+                    "Catatan pelanggaran di buku tata tertib.",
+                    "Surat peringatan dan pemanggilan orang tua.",
+                    "Skorsing atau tindakan lain sesuai kebijakan sekolah."
+                ]
+            }
+        };
+
+        // Daftar Pertanyaan dan Jawaban
+        const daftarPertanyaan = [
+            {
+                pertanyaan: "Apa yang dimaksud dengan informasi sekolah?",
+                jawaban: "Informasi sekolah adalah segala keterangan mengenai identitas sekolah, visi-misi, fasilitas, kegiatan, serta aturan yang perlu diketahui oleh warga sekolah dan masyarakat."
+            },
+            {
+                pertanyaan: "Sebutkan visi dan misi sekolah yang kamu ketahui!",
+                jawaban: "Contoh (SMAK Setia Bakti Ruteng):\n\nVisi: Menjadi sekolah Katolik yang unggul dalam iman, ilmu, dan pelayanan.\n\nMisi: Membentuk pribadi beriman, meningkatkan mutu akademik dan non-akademik, membina kedisiplinan, serta mengembangkan bakat dan minat siswa."
+            },
+            {
+                pertanyaan: "Mengapa penting bagi siswa untuk mengetahui fasilitas sekolah?",
+                jawaban: "Agar siswa bisa memanfaatkan fasilitas tersebut dengan baik untuk mendukung belajar, mengembangkan keterampilan, dan meningkatkan prestasi."
+            },
+            {
+                pertanyaan: "Apa manfaat mengetahui alamat dan identitas sekolah?",
+                jawaban: "Supaya siswa dan masyarakat mudah mengenali sekolah, mempermudah komunikasi, serta menunjukkan ciri khas sekolah."
+            },
+            {
+                pertanyaan: "Bagaimana cara sekolah mendukung siswa untuk mengembangkan bakat dan minat mereka?",
+                jawaban: "Dengan menyediakan kegiatan ekstrakurikuler, organisasi OSIS, serta lomba-lomba akademik dan non-akademik."
+            },
+            {
+                pertanyaan: "Menurutmu, apa hubungan antara visi sekolah dan keberhasilan siswa?",
+                jawaban: "Visi sekolah memberi arah dan tujuan pendidikan. Jika siswa menjalani proses belajar sesuai visi, maka mereka lebih mudah meraih keberhasilan akademik maupun karakter."
+            },
+            {
+                pertanyaan: "Mengapa setiap sekolah perlu memiliki aturan dan tata tertib yang jelas?",
+                jawaban: "Supaya tercipta kedisiplinan, keamanan, serta suasana belajar yang nyaman dan kondusif."
+            },
+            {
+                pertanyaan: "Apa yang akan terjadi jika seorang siswa sering terlambat masuk sekolah?",
+                jawaban: "Akan mendapat teguran, pembinaan, hingga pemanggilan orang tua bila terus mengulang."
+            },
+            {
+                pertanyaan: "Mengapa siswa diwajibkan memakai seragam sekolah sesuai aturan?",
+                jawaban: "Untuk menumbuhkan rasa kebersamaan, kedisiplinan, serta menunjukkan identitas sekolah."
+            },
+            {
+                pertanyaan: "Apa dampak negatif jika siswa membawa HP dan menggunakannya di kelas tanpa izin?",
+                jawaban: "Mengganggu konsentrasi belajar, menurunkan prestasi, dan bisa memicu pelanggaran disiplin."
+            },
+            {
+                pertanyaan: "Mengapa dilarang melakukan bullying atau perundungan di sekolah?",
+                jawaban: "Karena bullying merusak mental, mengganggu suasana belajar, dan bertentangan dengan nilai kemanusiaan serta iman."
+            },
+            {
+                pertanyaan: "Bagaimana sikap yang tepat saat berhadapan dengan guru dan karyawan sekolah?",
+                jawaban: "Menghormati, bersikap sopan, mendengarkan arahan, dan menaati perintah yang baik."
+            },
+            {
+                pertanyaan: "Sebutkan tiga contoh sanksi yang bisa diberikan kepada siswa yang melanggar tata tertib!",
+                jawaban: "Teguran lisan, surat peringatan, pemanggilan orang tua."
+            },
+            {
+                pertanyaan: "Apa yang bisa kamu lakukan untuk ikut menjaga kebersihan lingkungan sekolah?",
+                jawaban: "Membuang sampah pada tempatnya, menjaga taman sekolah, dan melaksanakan piket kelas dengan baik."
+            }
+        ];
+
+        // Fungsi untuk menampilkan informasi sekolah
+        function tampilkanInfoSekolah() {
+            let content = `
+                <h2>🏫 Informasi Sekolah</h2>
+                <p><strong>Nama Sekolah:</strong> ${infoSekolah.nama}</p>
+                <p><strong>Alamat:</strong> ${infoSekolah.alamat}</p>
+                <p><strong>Status:</strong> ${infoSekolah.status}</p>
+                <p><strong>Visi:</strong> ${infoSekolah.visi}</p>
+                <p><strong>Misi:</strong></p>
+                <ul>
+                    ${infoSekolah.misi.map(misi => `<li>${misi}</li>`).join('')}
+                </ul>
+                <p><strong>Fasilitas:</strong></p>
+                <ul>
+                    ${infoSekolah.fasilitas.map(fasilitas => `<li>${fasilitas}</li>`).join('')}
+                </ul>
+                <hr>
+                <h2>📋 Tata Tertib Siswa SMAK Setia Bakti Ruteng</h2>
+                <h3>A. Kehadiran & Waktu</h3>
+                <ul>
+                    ${infoSekolah.tataTertib.kehadiranWaktu.map(item => `<li>${item}</li>`).join('')}
+                </ul>
+                <h3>B. Seragam & Penampilan</h3>
+                <ul>
+                    ${infoSekolah.tataTertib.seragamPenampilan.map(item => `<li>${item}</li>`).join('')}
+                </ul>
+                <h3>C. Sikap & Tata Krama</h3>
+                <ul>
+                    ${infoSekolah.tataTertib.sikapTataKrama.map(item => `<li>${item}</li>`).join('')}
+                </ul>
+                <h3>D. Kegiatan Belajar</h3>
+                <ul>
+                    ${infoSekolah.tataTertib.kegiatanBelajar.map(item => `<li>${item}</li>`).join('')}
+                </ul>
+                <h3>E. Sanksi</h3>
+                <ul>
+                    ${infoSekolah.tataTertib.sanksi.map(item => `<li>${item}</li>`).join('')}
+                </ul>
+            `;
+            document.getElementById('content-area').innerHTML = content;
+        }
+
+        // Event listener untuk menu Home
+        document.getElementById('home-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            // Membuat dropdown menu
+            let dropdown = document.createElement('div');
+            dropdown.style.position = 'absolute';
+            dropdown.style.top = '60px'; // Sesuaikan posisi
+            dropdown.style.left = this.offsetLeft + 'px';
+            dropdown.style.backgroundColor = '#000';
+            dropdown.style.padding = '10px';
+            dropdown.style.zIndex = '1000';
+
+            let infoSekolahLink = document.createElement('a');
+            infoSekolahLink.href = '#';
+            infoSekolahLink.textContent = 'INFORMASI SEKOLAH';
+            infoSekolahLink.style.color = '#fff';
+            infoSekolahLink.style.display = 'block';
+            infoSekolahLink.style.textDecoration = 'none';
+            infoSekolahLink.style.fontWeight = 'bold';
+            infoSekolahLink.style.marginBottom = '5px';
+
+            // Menambahkan event listener untuk menampilkan info sekolah
+            infoSekolahLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                tampilkanInfoSekolah();
+                document.body.removeChild(dropdown); // Menghapus dropdown setelah dipilih
+            });
+
+            dropdown.appendChild(infoSekolahLink);
+            document.body.appendChild(dropdown);
+        });
+
+        // Event listener untuk tombol Cari
+        document.getElementById('search-button').addEventListener('click', function() {
+            let searchTerm = document.getElementById('search-input').value.toLowerCase();
+            let hasilPencarian = cariInformasi(searchTerm);
+            document.getElementById('content-area').innerHTML = hasilPencarian;
+        });
+
+        // Fungsi untuk mencari informasi
+        function cariInformasi(searchTerm) {
+            let content = '';
+
+            // Mencari di daftar pertanyaan dan jawaban
+            const pertanyaanResults = daftarPertanyaan.filter(item => item.pertanyaan.toLowerCase().includes(searchTerm) || item.jawaban.toLowerCase().includes(searchTerm));
+            if (pertanyaanResults.length > 0) {
+                content += '<h3>Pertanyaan & Jawaban:</h3>';
+                pertanyaanResults.forEach(item => {
+                    content += `<p><strong>Pertanyaan:</strong> ${item.pertanyaan}</p>`;
+                    content += `<p><strong>Jawaban:</strong> ${item.jawaban}</p><hr>`;
+                });
+            }
+
+            // Mencari di informasi sekolah
+            if (infoSekolah.nama.toLowerCase().includes(searchTerm)) {
+                content += `<p><strong>Nama Sekolah:</strong> ${infoSekolah.nama}</p>`;
+            }
+            if (infoSekolah.alamat.toLowerCase().includes(searchTerm)) {
+                content += `<p><strong>Alamat:</strong> ${infoSekolah.alamat}</p>`;
+            }
+            if (infoSekolah.status.toLowerCase().includes(searchTerm)) {
+                content += `<p><strong>Status:</strong> ${infoSekolah.status}</p>`;
+            }
+             if (infoSekolah.visi.toLowerCase().includes(searchTerm)) {
+                content += `<p><strong>Visi:</strong> ${infoSekolah.visi}</p>`;
+            }
+            
+            // Pencarian Misi
+           const misiResults = infoSekolah.misi.filter(misi => misi.toLowerCase().includes(searchTerm));
+            if (misiResults.length > 0) {
+                content += `<p><strong>Misi:</strong></p><ul>${misiResults.map(misi => `<li>${misi}</li>`).join('')}</ul>`;
+            }
+
+            // Pencarian Fasilitas
+            const fasilitasResults = infoSekolah.fasilitas.filter(fasilitas => fasilitas.toLowerCase().includes(searchTerm));
+            if (fasilitasResults.length > 0) {
+                content += `<p><strong>Fasilitas:</strong></p><ul>${fasilitasResults.map(fasilitas => `<li>${fasilitas}</li>`).join('')}</ul>`;
+            }
+
+            // Pencarian Tata Tertib
+            for (const key in infoSekolah.tataTertib) {
+                const tataTertibResults = infoSekolah.tataTertib[key].filter(item => item.toLowerCase().includes(searchTerm));
+                if (tataTertibResults.length > 0) {
+                    content += `<h3>${key}</h3><ul>${tataTertibResults.map(item => `<li>${item}</li>`).join('')}</ul>`;
+                }
+            }
+
+            if (content === '') {
+                content = '<p>Tidak ada informasi yang sesuai.</p>';
+            }
+
+            return content;
+        }
+    </script>
+
+</body>
+</html>
